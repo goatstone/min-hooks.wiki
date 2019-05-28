@@ -26,13 +26,13 @@ A messaging system is used to notify the user of events and confirm actions.
 </StoreProvider>
 ```
 
-### state
+### State
 
 ```
 {widgetNames: [], lastUpdate: ''}
 ```
 
-### actions
+### Actions
 
 * Add Widget Name
 * Edit Widget Name
