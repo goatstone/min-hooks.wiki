@@ -33,10 +33,9 @@ A messaging system is used to notify the user of events and confirm actions.
 ```
 
 ### actions
-```
-Add Widget Name
-Edit Widget Name
-Delete Widget Name
 
-Show Message
-```
+* Add Widget Name
+* Edit Widget Name
+* Delete Widget Name
+
+* Show Message
