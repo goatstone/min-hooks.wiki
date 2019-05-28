@@ -9,3 +9,6 @@ A messaging system is used to notify the user of events and confirm actions.
 The maintenance of the list is done with two user interface components, WidgetNames and AddEditWidgetName.
 
 
+```
+<Widgets>
+```
