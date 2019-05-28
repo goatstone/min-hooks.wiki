@@ -30,7 +30,7 @@ A messaging system is used to notify the user of events and confirm actions.
 
 ```
 interface WidgetNamesInterface{
-  widgetNames: array,
+  widgetNames: Array,
   lastUpdate: String
 }
 {widgetNames: [], lastUpdate: ''}
