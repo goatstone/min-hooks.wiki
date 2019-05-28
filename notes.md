@@ -6,7 +6,7 @@ The list holds a maximum of 20 items.
 
 A messaging system is used to notify the user of events and confirm actions.
 
-Main Component outline
+### Main Component outline
 
 ```
 <StoreProvider>
@@ -24,4 +24,19 @@ Main Component outline
     <WidgetMessage>
   </Widgets>
 </StoreProvider>
+```
+
+### state
+
+```
+{widgetNames: [], lastUpdate: ''}
+```
+
+### actions
+```
+Add Widget Name
+Edit Widget Name
+Delete Widget Name
+
+Show Message
 ```
