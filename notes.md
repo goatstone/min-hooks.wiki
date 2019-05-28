@@ -29,6 +29,10 @@ A messaging system is used to notify the user of events and confirm actions.
 ### State
 
 ```
+interface WidgetNamesInterface{
+  widgetNames: array,
+  lastUpdate: String
+}
 {widgetNames: [], lastUpdate: ''}
 ```
 
