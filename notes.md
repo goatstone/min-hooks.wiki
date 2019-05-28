@@ -11,7 +11,17 @@ Main Component outline
 ```
 <StoreProvider>
   <Widgets>
-
+    <WidgetHeader />
+    <WidgetManager>
+      <h3>header</h3>
+      <WidgetList>
+    </WidgetManager>
+    <WidgetControl>
+      <h3>header</h3>
+      <WidgetAdd />
+      <WidgetEdit />
+    </WidgetControl>
+    <WidgetMessage>
   </Widgets>
 </StoreProvider>
 ```
