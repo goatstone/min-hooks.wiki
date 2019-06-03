@@ -8,3 +8,5 @@ https://stackoverflow.com/questions/49640121/mixing-javascript-and-typescript-in
 https://fettblog.eu/typescript-react/hooks/
 
 https://redux.js.org/recipes/usage-with-typescript
+
+https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-classes-structs-and-interfaces
