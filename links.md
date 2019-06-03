@@ -6,3 +6,5 @@ https://itnext.io/replace-redux-state-with-react-hooks-and-context-7906e0fd5521
 https://stackoverflow.com/questions/49640121/mixing-javascript-and-typescript-in-node-js
 
 https://fettblog.eu/typescript-react/hooks/
+
+https://redux.js.org/recipes/usage-with-typescript
