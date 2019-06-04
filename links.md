@@ -14,3 +14,5 @@ https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-clas
 https://levelup.gitconnected.com/usetypescript-a-complete-guide-to-react-hooks-and-typescript-db1858d1fb9c
 
 https://github.com/typescript-cheatsheets/react-typescript-cheatsheet
+
+https://www.freecodecamp.org/news/typescript-curry-ramda-types-f747e99744ab/
