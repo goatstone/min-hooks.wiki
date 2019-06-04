@@ -10,3 +10,5 @@ https://fettblog.eu/typescript-react/hooks/
 https://redux.js.org/recipes/usage-with-typescript
 
 https://docs.microsoft.com/en-us/dotnet/standard/design-guidelines/names-of-classes-structs-and-interfaces
+
+https://levelup.gitconnected.com/usetypescript-a-complete-guide-to-react-hooks-and-typescript-db1858d1fb9c
